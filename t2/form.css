@@ -1,0 +1,45 @@
+.FORM input{
+    margin:0.25rem;
+    border: 1px  solid rgb(233, 233, 233);
+    border-left: 10px solid;
+    border-radius: 5px;
+    transition: border-color .5s ease-out;
+    padding: 10px;
+    border-bottom: 1px solid gray;
+}
+
+
+.FORM input:not([type="submit"]) {
+    border-left: 10px solid;
+    transition: border-color 1s ease-out;
+    border-bottom: 1px solid gray;
+
+}
+
+input [type="submit"] {
+    margin-top: 30px;
+
+}
+::placeholder{
+    color: rgb(171, 100, 100);
+}
+
+
+.myForm input:optional {
+    border-left-color: rgb(0, 0, 0);
+}
+
+.FORM input:invalid {
+    border-left-color: rgb(255, 38, 0);
+}
+.FORM input:valid {
+     border-left-color: rgb(47, 0, 128);
+}
+
+
+
+
+.FORM label{
+    display: block;
+    margin-top: 20px;
+}

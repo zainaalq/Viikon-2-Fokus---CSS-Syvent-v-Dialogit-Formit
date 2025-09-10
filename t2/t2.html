@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <title>01 - UI Layout </title>
+
+ <!---style link-->
+    <link rel="stylesheet" href="t2.css">
+    <link rel="stylesheet" href="form.css">
+    
+
+    
+
+</head>
+
+<body>
+  
+   <!--header strat--> 
+   <header>
+    <div id="navbar"></div>
+    
+       <nav>
+			<ul>
+				<li><a href="" id="logo">Lounari.</a></li>
+				<li><a href="#ETUSIVU" class="etusivu">Etusivu</a></li>
+				<li><a href="#RUOKALISTAT" class="">Ruokalistat</a></li>
+				<li><a href="#INFO" class="">Yhteystiedot</a></li>
+			</ul>
+			<span class="header-links"></span>
+		</nav>
+         
+  </header>
+  <!--header end-->
+
+    <!--sisältö-->
+<main>
+    <section>
+<p class="intro">Tänne lisää sisältöä seuraavina viikkoina </p>
+
+<button id="showdialog">näyttää  dialogia:</button>
+<dialog closedby="">
+
+    <p>Greetings, one and all</p>
+    
+    <form  class="FORM" action="">
+      <h3 class ="main_cl">Tervetuloa, kirjaudu sisään....</h3>
+      <fieldset>
+
+        <label for="yourName">Sukunimi, minimi 3 kirjainta:</label>
+        <input  
+          type="text"  
+          id= "yourName" 
+          name="yourName" 
+          placeholder="sukunimi" 
+          minlength="4" 
+          max="28"
+          required
+          /> 
+          
+
+
+
+        <label for="yourEmail">sähköposti osoite(@metropolia.fi):</label>
+        <input 
+          type="email" 
+          id="yourEmail"  
+          name="yourEmail"
+          pattern=".+@metropolia\.fi"
+          required
+          />
+
+
+        <label for="passWord">salasan:</label>
+        <input  
+          type="password" 
+          id="passWord"
+           name="passWord" 
+           pattern="^(?=.*[A-Z])(?=.*\d)[A-Za-z\d]{8,}$"
+           required/>
+        <br/>
+        <input type="submit" value="submit"/>
+      </fieldset>
+    </form>
+
+    <button>CLOSE</button>
+
+</dialog>
+</section>
+
+
+
+
+<section class="about" id="about-info">
+  <div>
+  <img src="kuvat/pizzapala.png" alt="pizzapala" class="pizzapala"/>
+  
+    <img src="kuvat/myllypuro-terassi.webp" alt="myllypuro terassi" class="myllypuro-terassi-kuva"/>
+    <div class="about-text">
+      <h3 class="lisää_meistä">LISÄÄ MEISTÄ</h3>
+      <h2 class="black_cl bolder mb-10">Tämä on meidän tarinamme</h2>
+      <p class="p" >
+        Lounarin tuotevalikoima on omassa keittiössä valmistettu. Käytämme aina tuoreita raaka-aineita
+        ja otamme huomioon erityisruokavaliot. Valikoimamme vaihtelee sesonkien ja saatavuuden mukaan
+        päivittäin. Tavoitteenamme on Metropolian kampusuudistuksen myötä palvella tulevaisuudessa
+        yhdenvertaisesti kaikkia metropolilaisia.
+      </p>
+    </div>
+   </div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+  <footer>
+    <p>Copyright, Meitsi</p>
+  </footer>
+
+
+
+
+<script src="dialog.js"></script> <!--ei saa laita tämä ylhällä muuten se ei toimi(aina ennen  </body> )-->
+ </body>
+</html>

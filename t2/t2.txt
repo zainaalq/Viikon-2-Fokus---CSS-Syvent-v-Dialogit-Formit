@@ -1,0 +1,39 @@
+<dialog closedby="">
+"tossa saa laitta joko näistä"
+* "" => tyhjä => esc nappi poistuu
+* none =>  esc ei ennä toimi
+* any => ihan mihin tahnassa laitta hiirri niin se poistuu
+* closerequest => ohjelma saa siitä ilmoituksen ennen kuin sulkeminen tapahtuu.
+
+
+-----------------------------------------------------------------------------
+
+
+<form action="">
+      <input type="text"/>
+    </form>
+    <button  autofocus type="button" id="sulje">Sulje</button>
+ * toi autofocus niin se mene siihen inputiin
+
+ ------------------------------------------------------------------------------------------------------------------------------------
+
+
+
+
+ body:has(dialog[open]){
+  overflow-y: hidden;
+}
+
+* ton avulla kun dialogi auki niin se tausta sivu ei voida skrollata 
+
+
+------------------------------------------------------------------------------------------------------------------
+
+ <style>
+       input{
+        display: block;
+       }
+    </style>
+
+    * asiat men allekain ilman sen asiat menee vierekäin
+    
